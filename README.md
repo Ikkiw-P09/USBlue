@@ -1,5 +1,5 @@
 # USBlue
-USBlue is a DIY project that allows you to convert wired Human Interface Devices (HID) or compatible devices to wireless with your own hands (and YOUR OWN MONEY 💸).
+USBlue is a DIY project that allows you to convert wired Human Interface Devices (HID) or compatible devices to wireless with your own hands (and **YOUR OWN MONEY** 💸).
 
 ## Purpose
 USBlue is designed for users who have wired USB-A devices (or other devices via USB-A adapters) and want to make them wireless using Bluetooth.
